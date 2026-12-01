@@ -1,11 +1,10 @@
 services:
   zlm:
-    # ZLM_IMAGE来自.env，由教师在课堂现场指定。
-    # 不要把私有仓库地址、账号或令牌写入公开仓库。
+    # 课程统一镜像来自AirAI-Lab发布版，tag固定，不使用latest。
     image: ${ZLM_IMAGE}
-    # ZLM_CONTAINER保持zlm_g01，方便全班命令和任务卡一致。
+    # 全班固定容器名，便于任务卡、脚本和课堂命令保持一致。
     container_name: ${ZLM_CONTAINER}
-    # 容器退出后由Docker自动重启；restart不等于视频流一定在线。
+    # 容器退出后自动重启；重启只说明服务进程拉起，不代表已有视频流。
     restart: unless-stopped
     # 左边是Ubuntu WSL2本机端口，右边是容器内服务端口。
     # 1935用于RTMP推拉流，8080映射容器80端口用于HTTP服务入口，

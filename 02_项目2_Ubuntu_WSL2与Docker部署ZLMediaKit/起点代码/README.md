@@ -18,7 +18,7 @@ cd '/mnt/d/net-course/计算机网络应用/02_项目2_Ubuntu_WSL2与Docker部�
 cp .env.example .env
 ```
 
-`ZLM_IMAGE`由教师现场指定；未获得指定值前保持为空。`ZLM_CONTAINER`保持`zlm_g01`。
+`ZLM_IMAGE`固定为 `{ZLM_IMAGE}`，`ZLM_CONTAINER`固定为`zlm_g01`。教师提供离线包时，先用`docker load`导入，再执行后续命令。
 
 ## 启动与复核
 

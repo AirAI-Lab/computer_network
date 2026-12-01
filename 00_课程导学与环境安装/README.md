@@ -165,7 +165,7 @@ cd '/mnt/d/net-course/计算机网络应用/02_项目2_Ubuntu_WSL2与Docker部�
 cp .env.example .env
 ```
 
-随后按教师现场给出的镜像tag填写 `.env` 中的 `ZLM_IMAGE`。没有获得教师指定值时不要猜测。
+随后核对 `.env` 中的 `ZLM_IMAGE`。课程统一值为 `ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b`；教师提供离线包时，先执行 `docker load` 导入。
 
 ### 5. 检查Compose配置并启动容器
 

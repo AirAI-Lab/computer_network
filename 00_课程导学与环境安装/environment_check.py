@@ -272,7 +272,7 @@ def docker_checks(container: str, image: str, code_dir: Path) -> dict[str, Any]:
         "composeConfig": {
             "status": status(compose_config["ok"]),
             "output": compose_config["output"] or "docker compose config --quiet 无输出，表示语法通过。",
-            "advice": "" if compose_config["ok"] else "compose配置无效。检查.env是否存在、ZLM_IMAGE是否为教师指定tag、缩进是否被修改。",
+            "advice": "" if compose_config["ok"] else "compose配置无效。检查.env是否存在、ZLM_IMAGE是否为课程统一镜像、缩进是否被修改。",
         },
         "containerShell": {
             "status": status(container_echo["ok"]),
@@ -366,7 +366,7 @@ def project_files_check(code_dir: Path) -> dict[str, Any]:
         **details,
         "output": json.dumps(details, ensure_ascii=False),
         "advice": "" if ok else (
-            "在项目2/07_起点代码中复制.env.example为.env，并由教师现场提供ZLM_IMAGE。"
+            "在项目2/07_起点代码中复制.env.example为.env，并核对课程统一镜像ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b。"
             "ZLM_CONTAINER保持zlm_g01。"
         ),
     }

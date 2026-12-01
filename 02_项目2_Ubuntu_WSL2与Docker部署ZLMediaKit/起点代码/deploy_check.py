@@ -1,4 +1,5 @@
 
+
 """
 文件：deploy_check.py
 所属项目：项目2 Ubuntu WSL2与Docker部署ZLMediaKit
@@ -8,7 +9,6 @@
 运行目录：项目2/07_起点代码。
 完成标志：生成JSON证据，并保留播放端manual-review，不用端口通代替画面确认。
 """
-from __future__ import annotations
 
 import argparse
 import json

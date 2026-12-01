@@ -23,10 +23,11 @@
 3. 在Windows PowerShell执行 `wsl -d Ubuntu`，进入Ubuntu WSL2。
 4. 在Ubuntu执行 `/mnt/d/...` 路径；不要在PowerShell执行 `/mnt/d/...`。
 5. 按指南完成 Docker Engine 和课程工具安装。
-6. 阅读 `00_课程导学与环境安装/Python与Shell零基础入门指南.docx` 和 `代码阅读速查表.docx`。
-7. 运行项目0 `environment_check.py`，保存JSON与Markdown报告。
-8. 用Windows VLC播放 `rtmp://127.0.0.1:1935/course/env_check`，保存画面截图。
-9. 按各项目任务卡完成实操和证据归档。
+6. 在Ubuntu执行 `docker pull ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b`，确认课程统一镜像可用。
+7. 阅读 `00_课程导学与环境安装/Python与Shell零基础入门指南.docx` 和 `代码阅读速查表.docx`。
+8. 运行项目0 `environment_check.py`，保存JSON与Markdown报告。
+9. 用Windows VLC播放 `rtmp://127.0.0.1:1935/course/env_check`，保存画面截图。
+10. 按各项目任务卡完成实操和证据归档。
 
 ## 环境主线
 
@@ -39,6 +40,12 @@ Windows宿主机
 ```
 
 课程Python代码在Ubuntu WSL2运行；Windows主要用于文件管理和VLC播放复核。
+
+课程统一ZLMediaKit镜像：
+
+```text
+ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b
+```
 
 ## 如何运行脚本
 

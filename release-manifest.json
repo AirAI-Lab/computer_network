@@ -1,8 +1,8 @@
 {
   "name": "计算机网络应用学生公开版",
-  "generatedAt": "2026-11-19T09:26:57",
+  "generatedAt": "2026-12-01T20:42:34",
   "fileCount": 85,
-  "totalBytes": 124496200,
+  "totalBytes": 124496488,
   "files": [
     {
       "path": ".gitattributes",
@@ -16,8 +16,8 @@
     },
     {
       "path": "00_课程导学与环境安装/environment_check.py",
-      "bytes": 28039,
-      "sha256": "69c9bd4db76c9261e82b4190b51b5f3f9582be890a6b8cdb38ea673ec6a53c18"
+      "bytes": 28083,
+      "sha256": "419a7dc7c73c693273ad8c0b66d34953846d407a6dea75a10edd357a57dbd59f"
     },
     {
       "path": "00_课程导学与环境安装/install_docker_engine_ubuntu.sh",
@@ -31,18 +31,18 @@
     },
     {
       "path": "00_课程导学与环境安装/README.md",
-      "bytes": 10966,
-      "sha256": "9c068b3cd57e2d099e9bcefcb97c2a800ce948bc8c375dc6b7c1171fb5721987"
+      "bytes": 11019,
+      "sha256": "9dab1709d5c28c655ca40a9673391b8e5b332db6d2ee7fdb0496b92a93f09a83"
     },
     {
       "path": "00_课程导学与环境安装/任务卡/项目0第1课时任务卡+文奴.docx",
       "bytes": 41259,
-      "sha256": "4f59564442459a36e24ff3b4571235c2ed9ab6f30d17b2193e0c249dc979ce76"
+      "sha256": "d0b9719823f24169f16f2703092610bd5e1cf850a9c43fc3debafcf1b791d749"
     },
     {
       "path": "00_课程导学与环境安装/任务卡/项目0第2课时任务卡+文奴.docx",
-      "bytes": 41433,
-      "sha256": "d6dd4acc8eff907d81c4bd03189a1d87373ca94119345f7a25e7b99d9369f6a4"
+      "bytes": 41421,
+      "sha256": "3e8b4ed45287f404f58e84f955c8f204c0d5ef88b59b9a03c6de126e37ed6212"
     },
     {
       "path": "00_课程导学与环境安装/计算机网络技术基础实训+Python与Shell零基础入门指南+文奴.docx",
@@ -61,23 +61,23 @@
     },
     {
       "path": "00_课程导学与环境安装/项目0环境安装与验收指南.docx",
-      "bytes": 44534,
-      "sha256": "dceb9283ed20d6149f490b9182a7a96a622a49ccf3a75488fbac63b8a54c41f9"
+      "bytes": 44526,
+      "sha256": "568014a235bffa84f79e95a2467b64d68c7bd6e32ec03932a5263e71321763cb"
     },
     {
       "path": "01_项目1_网络视频链路认知与地址解析/任务卡/项目1第2课时任务卡+文奴.docx",
       "bytes": 41379,
-      "sha256": "80f24843002742792c43da3849b614e50ceaf2ab8987d37407b8e7fe2de090cb"
+      "sha256": "eb59a6207f09225d7eb2a8a214778eaad6e68ec1921568279b10b99a111377c6"
     },
     {
       "path": "01_项目1_网络视频链路认知与地址解析/任务卡/项目1第3课时任务卡+文奴.docx",
       "bytes": 40013,
-      "sha256": "74db1aaa641f6f9f33ace20528cefb3c104c2faec33f8a3159fda49c7750a48b"
+      "sha256": "2425c4d321de015802414d78d0b2ee0a0cbcf3b4c9482d6ec53b34633a436584"
     },
     {
       "path": "01_项目1_网络视频链路认知与地址解析/任务卡/项目1第4课时任务卡+文奴.docx",
       "bytes": 39854,
-      "sha256": "d86d842adb080ea7277d41da5b992e16fbfcbc76239e288e8b6f6b7d3a52288c"
+      "sha256": "87398bf00fa5e74706dd27a178ea188fc97006c18daf948e1659ba5fa8685b37"
     },
     {
       "path": "01_项目1_网络视频链路认知与地址解析/起点代码/link_report.py",
@@ -101,53 +101,53 @@
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/任务卡/项目2第2课时任务卡+文奴.docx",
-      "bytes": 40114,
-      "sha256": "ca443f6c3da779c1cb4f6cf1b93629f0460f20c9719e64751e0eba147f52a920"
+      "bytes": 40153,
+      "sha256": "bd7acb89960c0713e0fadeea230f531c821ac14d6c3840eebecab9639d601b87"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/任务卡/项目2第3课时任务卡+文奴.docx",
-      "bytes": 40139,
-      "sha256": "b5ca9c73a196eb147167806664af56e0b4181625018f9791e62b4735c926f228"
+      "bytes": 40138,
+      "sha256": "24556f8fb14e148efb193702e9deb59b29e83bc2565c7c5d88670a28ff1df29b"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/任务卡/项目2第4课时任务卡+文奴.docx",
       "bytes": 39703,
-      "sha256": "37f1720d5a218ae11245b3e7a5f3629ba847fcc25cb045885f71ef9467a7ab42"
+      "sha256": "f3cebaf8f90fff88228465d1acc131258cbffbb71dd128896b5f918a1da86099"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/.env.example",
-      "bytes": 198,
-      "sha256": "f71b8e09bd7d0da7bd3b8be987b51f98b9f5a636462d36d028e2aa1856ef2a40"
+      "bytes": 168,
+      "sha256": "486d822bba44e45e35dda9a6618f4a7a8e9e9501090b7ead0d37a1d4ae55174a"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/deploy_check.py",
-      "bytes": 2997,
-      "sha256": "f9de65121eeb857a9669bac2922a0cac8a308c24dfac84f0ebda97becc345c9c"
+      "bytes": 2963,
+      "sha256": "b1c835131f077ca53180be2256c2bed559cee2d85928b3590ffb109280cdcfa5"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/docker-compose.yml",
-      "bytes": 719,
-      "sha256": "fa5a07cf4715a80013b7b4cd409ea9e04fc51bb23e1cccc6f5d94574890377ab"
+      "bytes": 689,
+      "sha256": "3faf4feb0848567de406b946c649eb843d6b002e7c675ee25bf4554661695cf2"
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/README.md",
-      "bytes": 915,
-      "sha256": "d559c5841aab4388ab7ec11d971bfe0074a4bc0a9f91dbda224d5c19250e0bdf"
+      "bytes": 963,
+      "sha256": "6b2798cdfe4d2164fea1e73df7bcd0a557fc95fee6ec2a466d6d891c98e95b97"
     },
     {
       "path": "03_项目3_Python与FFmpeg一路流工程化/任务卡/项目3第2课时任务卡+文奴.docx",
       "bytes": 39978,
-      "sha256": "01041a0a5e22958d6054b4080c29ae59a8d84aa2d2d93a899528dfe235d53205"
+      "sha256": "f9f957e1447a1420bf5bfa2d35523763a01c67d8228422502bf78cbdccd36184"
     },
     {
       "path": "03_项目3_Python与FFmpeg一路流工程化/任务卡/项目3第3课时任务卡+文奴.docx",
       "bytes": 39898,
-      "sha256": "ca7c58dd518ba7c483ed23630a69fe7d9c7f85671bce506e1cac9e85f914a9bc"
+      "sha256": "70892272e3f12e319e77dd58aee04a9aefed8f38c8cfba7b2c3a7a5329399075"
     },
     {
       "path": "03_项目3_Python与FFmpeg一路流工程化/任务卡/项目3第4课时任务卡+文奴.docx",
       "bytes": 39734,
-      "sha256": "db210514c554b91d821cb4128fe962ea15ea36bef8835f5e30458602fe20bda6"
+      "sha256": "2c7078ffc54e1bc8b49f75a42a9fa783cc61109f9f50728e59275dd3f7efe550"
     },
     {
       "path": "03_项目3_Python与FFmpeg一路流工程化/起点代码/README.md",
@@ -177,17 +177,17 @@
     {
       "path": "04_项目4_网络视频服务五层排障/任务卡/项目4第2课时任务卡+文奴.docx",
       "bytes": 39935,
-      "sha256": "dae724016f1f19a831c2d4bbb53eb2cce458389855b680b09d03b05d2563c406"
+      "sha256": "2babeae54ab921119dabbae515e7f9d144e16a3614c8ab91af793a65652207b4"
     },
     {
       "path": "04_项目4_网络视频服务五层排障/任务卡/项目4第3课时任务卡+文奴.docx",
       "bytes": 39835,
-      "sha256": "94caa63bc980e88c99c132717d99b92290557af4f68798e353ffab13ba21757c"
+      "sha256": "7dc2d07cf37a3f9c5cbd11624f3be224e7796f7f607200e1a9428181aba53b4b"
     },
     {
       "path": "04_项目4_网络视频服务五层排障/任务卡/项目4第4课时任务卡+文奴.docx",
       "bytes": 39658,
-      "sha256": "fbb082c52d46f6e1458de0e99ccdc3b5685343b1dfb54d0313e128aeb4eb0831"
+      "sha256": "e868b441a4bf441cd2ce41daaa43ff1d8a6d4a807f62012b9472db660d53baac"
     },
     {
       "path": "04_项目4_网络视频服务五层排障/起点代码/diagnose.py",
@@ -207,17 +207,17 @@
     {
       "path": "05_项目5_多路流与多协议测试/任务卡/项目5第2课时任务卡+文奴.docx",
       "bytes": 39874,
-      "sha256": "e6f9c03ef9df9be3115cca78d87934e5985dcc459ac4066214747860b7d6e811"
+      "sha256": "af57f1d5d7cf0c552cb5920d3d739ae1b05e42ad1e3c557bf4aee81906f3a684"
     },
     {
       "path": "05_项目5_多路流与多协议测试/任务卡/项目5第3课时任务卡+文奴.docx",
       "bytes": 39824,
-      "sha256": "88160d69a40ba79efa3cc1e9512dfa70db736592a0b02294cf0229b616ac48c0"
+      "sha256": "3359bfe37803f162d90c2cdac5a3e8e4eea657c581c1f2fd3c18ff361c1402f4"
     },
     {
       "path": "05_项目5_多路流与多协议测试/任务卡/项目5第4课时任务卡+文奴.docx",
       "bytes": 39721,
-      "sha256": "e740f4971778279dc0a78026ee75dfc109cad807bf5a76af3946b56eb8766bad"
+      "sha256": "69e6f8399f559fabaa7f10e7802202a596791bdd4097d4bbd8a83cafef324781"
     },
     {
       "path": "05_项目5_多路流与多协议测试/起点代码/multi_stream_config.json",
@@ -247,12 +247,12 @@
     {
       "path": "06_综合验收与答辩/任务卡/第23课时任务卡+文奴.docx",
       "bytes": 39867,
-      "sha256": "72ff587c818896a11a0b272803d0435bc9d2a98beaa70b4aa4d338c701d1c936"
+      "sha256": "bf1bf0117b9e73c6473e8b70c8628eeb4b32e67aee41b222fb13fb903099b086"
     },
     {
       "path": "06_综合验收与答辩/任务卡/第24课时任务卡+文奴.docx",
       "bytes": 39932,
-      "sha256": "5e5af2960a9cc3776107ff9dab467904f764ce7ebae073881741c085f7d8968c"
+      "sha256": "13659c3ed5ec9cccd2db6b96c35f3f56b4557e874836895eb5061a4de1ea6635"
     },
     {
       "path": "06_综合验收与答辩/起点代码/acceptance_check.py",
@@ -291,8 +291,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3801,
-      "sha256": "9177bf6e9e51ea543a3b443b89c3d034a35eda58257d82dfc9dd6e6f584478fb"
+      "bytes": 4020,
+      "sha256": "0b05999fde03e30b8986f42b392ac4466702b025ff8a0f93913c8ba550379eb9"
     },
     {
       "path": "原理动画/0A+一秒画面为什么不能硬塞+原理动画.mp4",
