@@ -1,8 +1,8 @@
 {
   "name": "计算机网络应用学生公开版",
-  "generatedAt": "2026-12-01T20:46:02",
+  "generatedAt": "2026-12-01T21:03:05",
   "fileCount": 85,
-  "totalBytes": 124496488,
+  "totalBytes": 124496524,
   "files": [
     {
       "path": ".gitattributes",
@@ -131,8 +131,8 @@
     },
     {
       "path": "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/README.md",
-      "bytes": 963,
-      "sha256": "6b2798cdfe4d2164fea1e73df7bcd0a557fc95fee6ec2a466d6d891c98e95b97"
+      "bytes": 999,
+      "sha256": "a805e8eef79a6bda75ed33f868663cc9ca5378c82d36c78054ccc6e8c8104714"
     },
     {
       "path": "03_项目3_Python与FFmpeg一路流工程化/任务卡/项目3第2课时任务卡+文奴.docx",
