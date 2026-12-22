@@ -19,15 +19,16 @@
 ## 第一次上课从哪里开始
 
 1. 阅读 `00_课程导学与环境安装/项目0环境安装与验收指南.docx`。
-2. 在Windows PowerShell执行 `wsl -l -v`，确认Ubuntu为WSL2。
-3. 在Windows PowerShell执行 `wsl -d Ubuntu`，进入Ubuntu WSL2。
-4. 在Ubuntu执行 `/mnt/d/...` 路径；不要在PowerShell执行 `/mnt/d/...`。
-5. 按指南完成 Docker Engine 和课程工具安装。
-6. 在Ubuntu执行 `docker pull ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b`，确认课程统一镜像可用。
-7. 阅读 `00_课程导学与环境安装/Python与Shell零基础入门指南.docx` 和 `代码阅读速查表.docx`。
-8. 运行项目0 `environment_check.py`，保存JSON与Markdown报告。
-9. 用Windows VLC播放 `rtmp://127.0.0.1:1935/course/env_check`，保存画面截图。
-10. 按各项目任务卡完成实操和证据归档。
+2. 如果没有Ubuntu WSL2，先阅读 `00_课程导学与环境安装/Ubuntu WSL2从零安装指南.docx` 并完成安装、重启和首次用户设置。
+3. 在Windows PowerShell执行 `wsl -l -v`，确认Ubuntu为WSL2。
+4. 在Windows PowerShell执行 `wsl -d Ubuntu`，进入Ubuntu WSL2。
+5. 在Ubuntu执行 `/mnt/d/...` 路径；不要在PowerShell执行 `/mnt/d/...`。
+6. 按指南完成 Docker Engine 和课程工具安装。
+7. 在Ubuntu执行 `docker pull ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b`，确认课程统一镜像可用。
+8. 阅读 `00_课程导学与环境安装/Python与Shell零基础入门指南.docx` 和 `代码阅读速查表.docx`。
+9. 运行项目0 `environment_check.py`，保存JSON与Markdown报告。
+10. 用Windows VLC播放 `rtmp://127.0.0.1:1935/course/env_check`，保存画面截图。
+11. 按各项目任务卡完成实操和证据归档。
 
 ## 环境主线
 
@@ -82,7 +83,7 @@ exit
 - `课件PDF`：7份主课件PDF。
 - `视频课件`：7个项目主线视频课件。
 - `原理动画`：9条概念与流程动画。
-- `00_课程导学与环境安装`：导学、环境指南、Linux入门、Python与Shell入门、自检脚本。
+- `00_课程导学与环境安装`：导学、环境指南、Ubuntu WSL2从零安装指南、Linux入门、Python与Shell入门、自检脚本。
 - `01_项目1` 至 `05_项目5`：学生任务卡与起点代码。
 - `06_综合验收与答辩`：最终验收任务与起点代码。
 - `教学文件`：教学大纲和两个班级进度表。

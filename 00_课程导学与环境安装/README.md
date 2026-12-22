@@ -44,6 +44,32 @@ Ubuntu WSL2中访问同一个目录：
 |`用户名@主机名:~$`|Ubuntu WSL2|`/mnt/d/net-course/...`|执行课程安装、Python、FFmpeg、docker命令|
 |`/ #`或容器内提示符|ZLMediaKit容器|容器内部路径|只做服务检查，执行`exit`退出|
 
+## 如果还没有安装Ubuntu WSL2
+
+先阅读《Ubuntu WSL2从零安装指南》，按指南完成以下流程：
+
+```powershell
+wsl --status
+wsl --list --verbose
+wsl --list --online
+wsl --install -d Ubuntu-22.04
+wsl --set-default-version 2
+```
+
+如果 `Ubuntu-22.04` 不在在线列表中，改用：
+
+```powershell
+wsl --install -d Ubuntu
+```
+
+安装后必须重启电脑，再从开始菜单打开Ubuntu，完成用户名和密码首次设置。最终验收标准是：
+
+```powershell
+wsl --list --verbose
+```
+
+输出中Ubuntu所在行应为 `VERSION 2`，状态为 `Running`。
+
 ### 1. 从Windows PowerShell进入Ubuntu WSL2
 
 在Windows PowerShell执行：
