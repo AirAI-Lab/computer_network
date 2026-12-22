@@ -19,7 +19,7 @@
 ## 第一次上课从哪里开始
 
 1. 阅读 `00_课程导学与环境安装/项目0环境安装与验收指南.docx`。
-2. 如果没有Ubuntu WSL2，先阅读 `00_课程导学与环境安装/Ubuntu WSL2从零安装指南.docx` 并完成安装、重启和首次用户设置。
+2. 如果没有Ubuntu WSL2，先阅读 `00_课程导学与环境安装/计算机网络技术基础实训+Ubuntu WSL2从零安装指南+文奴.docx` 并完成安装、重启和首次用户设置。
 3. 在Windows PowerShell执行 `wsl -l -v`，确认Ubuntu为WSL2。
 4. 在Windows PowerShell执行 `wsl -d Ubuntu`，进入Ubuntu WSL2。
 5. 在Ubuntu执行 `/mnt/d/...` 路径；不要在PowerShell执行 `/mnt/d/...`。

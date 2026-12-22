@@ -1,8 +1,8 @@
 {
   "name": "计算机网络应用学生公开版",
-  "generatedAt": "2026-12-22T11:13:28",
+  "generatedAt": "2026-12-22T11:20:14",
   "fileCount": 86,
-  "totalBytes": 124664504,
+  "totalBytes": 124664586,
   "files": [
     {
       "path": ".gitattributes",
@@ -296,8 +296,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4210,
-      "sha256": "fc8f6769062619398c17283abb404e1be7cd22ad8e328d1301dae52dddaf6334"
+      "bytes": 4251,
+      "sha256": "3d5556af58a73c820cf9dc7d57567be0b24e259c6c41642476313596ab9fdbb5"
     },
     {
       "path": "原理动画/0A+一秒画面为什么不能硬塞+原理动画.mp4",
@@ -361,8 +361,8 @@
     },
     {
       "path": "脚本运行指南.md",
-      "bytes": 3977,
-      "sha256": "688baad96782c53cef2d7513593edf978eb88060c258ae8e16f15f26468f129c"
+      "bytes": 4018,
+      "sha256": "be059e3352075fb8a348e7e337e6e8a7bd564e0995e988808fb7bdf4d0f8d87f"
     },
     {
       "path": "视频课件/综合验收主线视频课件.mp4",
