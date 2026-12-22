@@ -9,7 +9,8 @@ URL五字段解析、媒体信息读取和链路报告。
 ## 示例入口
 
 ```bash
-python 起点代码/url_parser.py --url rtmp://127.0.0.1:1935/course/cam_g01
+cd '/mnt/d/net-course/release/student/computer_network/01_项目1_网络视频链路认知与地址解析/起点代码'
+python3 url_parser.py --url 'rtmp://127.0.0.1:1935/course/cam_g01'
 ```
 
 ## 要求

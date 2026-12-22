@@ -65,7 +65,7 @@ wsl -d Ubuntu
 
 ```bash
 # 进入Ubuntu后执行，进入项目0目录
-cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装/06_环境安装与自检'
+cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 ```
 
 ```bash
