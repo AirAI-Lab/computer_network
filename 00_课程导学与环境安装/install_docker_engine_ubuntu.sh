@@ -6,7 +6,7 @@ set -euo pipefail
 # 主路线：Windows宿主机 + Ubuntu WSL2 + Ubuntu内Docker Engine。
 # 本脚本不安装Docker Desktop；Docker Desktop仅作为备用路线。
 # 运行目录：
-#   cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+#   cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 # 运行命令：
 #   bash install_docker_engine_ubuntu.sh
 # ============================================================

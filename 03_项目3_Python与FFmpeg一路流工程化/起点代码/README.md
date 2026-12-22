@@ -3,7 +3,7 @@
 ## 运行目录
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/03_项目3_Python与FFmpeg一路流工程化/07_起点代码'
+cd '/mnt/d/net-course/release/student/computer_network/03_项目3_Python与FFmpeg一路流工程化/起点代码'
 ```
 
 ## 基本流程

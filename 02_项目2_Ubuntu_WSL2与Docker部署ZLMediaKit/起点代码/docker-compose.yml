@@ -1,3 +1,4 @@
+name: course
 services:
   zlm:
     # 课程统一镜像来自AirAI-Lab发布版，tag固定，不使用latest。

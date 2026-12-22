@@ -25,13 +25,13 @@ Windows宿主机
 Windows资源管理器中：
 
 ```text
-D:\net-course\计算机网络应用
+D:\net-course\release\student\computer_network
 ```
 
 Ubuntu WSL2中访问同一个目录：
 
 ```text
-/mnt/d/net-course/计算机网络应用
+/mnt/d/net-course/release/student/computer_network
 ```
 
 ## 先确认自己在哪一层
@@ -84,7 +84,7 @@ wsl -d Ubuntu
 也可以从Windows开始菜单直接打开“Ubuntu”。进入后再执行：
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 pwd
 ls
 ```
@@ -163,8 +163,8 @@ Linux区分大小写，路径含中文或空格时建议用英文引号包住。
 ### 1. 进入Ubuntu并进入项目0自检目录
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用'
-cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+cd '/mnt/d/net-course/release/student/computer_network'
+cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 pwd
 ```
 
@@ -187,7 +187,7 @@ bash install_docker_engine_ubuntu.sh
 ### 4. 准备项目2配置
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/07_起点代码'
+cd '/mnt/d/net-course/release/student/computer_network/02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码'
 cp .env.example .env
 ```
 
@@ -229,7 +229,7 @@ exit
 ### 7. 检查RTMP端口和测试视频
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用'
+cd '/mnt/d/net-course/release/student/computer_network'
 nc -zv 127.0.0.1 1935
 ffprobe -v error -show_format -show_streams 'data/passage.mp4'
 ```
@@ -239,7 +239,7 @@ ffprobe -v error -show_format -show_streams 'data/passage.mp4'
 ### 8. 运行环境验收
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 python3 environment_check.py
 ```
 

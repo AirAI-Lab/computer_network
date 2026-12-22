@@ -5,7 +5,7 @@ set -euo pipefail
 # 项目0：Ubuntu WSL2基础工具安装脚本
 # 运行层：Ubuntu WSL2，不在Windows PowerShell中运行。
 # 运行目录：
-#   cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+#   cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
 # 运行命令：
 #   bash install_ubuntu_tools.sh
 # ============================================================

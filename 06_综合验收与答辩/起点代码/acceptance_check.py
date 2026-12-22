@@ -17,11 +17,11 @@ from typing import Any
 
 
 REQUIRED = [
-    "01_项目1_网络视频链路认知与地址解析/07_起点代码/url_parser.py",
-    "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/07_起点代码/deploy_check.py",
-    "03_项目3_Python与FFmpeg一路流工程化/07_起点代码/stream_controller.py",
-    "04_项目4_网络视频服务五层排障/07_起点代码/diagnose.py",
-    "05_项目5_多路流与多协议测试/07_起点代码/protocol_matrix.py",
+    "01_项目1_网络视频链路认知与地址解析/起点代码/url_parser.py",
+    "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码/deploy_check.py",
+    "03_项目3_Python与FFmpeg一路流工程化/起点代码/stream_controller.py",
+    "04_项目4_网络视频服务五层排障/起点代码/diagnose.py",
+    "05_项目5_多路流与多协议测试/起点代码/protocol_matrix.py",
     "06_综合验收与答辩/project_report.md",
 ]
 

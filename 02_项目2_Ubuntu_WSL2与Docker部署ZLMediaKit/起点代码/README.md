@@ -14,7 +14,7 @@ Windows宿主机
 ## 准备配置
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/07_起点代码'
+cd '/mnt/d/net-course/release/student/computer_network/02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit/起点代码'
 cp .env.example .env
 ```
 

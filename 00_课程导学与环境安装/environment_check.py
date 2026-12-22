@@ -1,5 +1,5 @@
 
-"""
+r"""
 文件：environment_check.py
 所属项目：项目0 课程导学与环境安装
 适用对象：同学环境验收、教师现场复核
@@ -24,12 +24,12 @@
 
 四、默认目录
     Windows看到的课程目录：
-        D:\net-course\计算机网络应用
+        D:\net-course\release\student\computer_network
     Ubuntu WSL2看到的同一目录：
-        /mnt/d/net-course/计算机网络应用
+        /mnt/d/net-course/release/student/computer_network
 
 五、常用命令
-    cd '/mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/06_环境安装与自检'
+    cd '/mnt/d/net-course/release/student/computer_network/00_课程导学与环境安装'
     python3 environment_check.py
     python3 environment_check.py --skip-push --manual-push-confirmed
     python3 environment_check.py --playback-confirmed
@@ -64,8 +64,19 @@ from pathlib import Path
 from typing import Any
 
 
-PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 PROJECT2_NAME = "02_项目2_Ubuntu_WSL2与Docker部署ZLMediaKit"
+
+
+def discover_package_root() -> Path:
+    """自动识别课程根目录，兼容维护版和学生/教师发布包目录层级。"""
+    current = Path(__file__).resolve()
+    for parent in current.parents:
+        if (parent / "data" / "passage.mp4").is_file() and (parent / PROJECT2_NAME).is_dir():
+            return parent
+    return current.parents[2]
+
+
+PACKAGE_ROOT = discover_package_root()
 
 
 def run(command: list[str], timeout: int = 20, cwd: Path | None = None) -> dict[str, Any]:
@@ -171,15 +182,17 @@ def parse_env_value(env_text: str, key: str) -> str:
 def resolve_code_dir(explicit_dir: Path | None) -> dict[str, Any]:
     """定位项目2部署目录，优先使用学生起点代码。
 
-    学生公开包中没有06_参考代码，因此默认顺序必须是07_起点代码在前。
+    学生公开包中没有起点代码，因此默认顺序必须是起点代码在前。
     显式传入--code-dir时只检查该目录，避免脚本悄悄使用另一个目录。
     """
     if explicit_dir:
         candidates = [explicit_dir]
     else:
         candidates = [
-            PACKAGE_ROOT / PROJECT2_NAME / "07_起点代码",
-            PACKAGE_ROOT / PROJECT2_NAME / "06_参考代码",
+            PACKAGE_ROOT / PROJECT2_NAME / "起点代码",
+            PACKAGE_ROOT / PROJECT2_NAME / "起点代码",
+            PACKAGE_ROOT / PROJECT2_NAME / "起点代码",
+            PACKAGE_ROOT / PROJECT2_NAME / "起点代码",
         ]
     for candidate in candidates:
         candidate = candidate.expanduser().resolve()
@@ -195,8 +208,8 @@ def resolve_code_dir(explicit_dir: Path | None) -> dict[str, Any]:
         "path": str(explicit_dir.resolve() if explicit_dir else PACKAGE_ROOT / PROJECT2_NAME),
         "output": "未找到docker-compose.yml",
         "advice": (
-            "请确认当前目录是 /mnt/d/net-course/计算机网络应用/00_项目0_课程导学与环境安装/"
-            "06_环境安装与自检，或使用 --code-dir 显式指向项目2/07_起点代码。"
+            "请先进入脚本所在目录，再使用 --code-dir 显式指向项目2的Compose目录。"
+            "维护版通常是项目2/起点代码，学生公开包通常是项目2/起点代码。"
         ),
     }
 
@@ -242,7 +255,15 @@ def docker_checks(container: str, image: str, code_dir: Path) -> dict[str, Any]:
     image_result = run(["docker", "images", "--format", "{{.Repository}}:{{.Tag}}"])
     image_ok = bool(image and image in image_result["output"])
     port_mapping = run(["docker", "port", container])
-    compose_config = run(["docker", "compose", "config", "--quiet"], timeout=20, cwd=code_dir)
+    if image and container:
+        compose_config = run(["docker", "compose", "config", "--quiet"], timeout=20, cwd=code_dir)
+    else:
+        compose_config = {
+            "ok": False,
+            "returnCode": 2,
+            "output": "ZLM_IMAGE或ZLM_CONTAINER为空，不能执行docker compose config。",
+            "timedOut": False,
+        }
     container_echo = run(["docker", "exec", container, "sh", "-c", "echo container-shell-ok"])
 
     return {
@@ -272,7 +293,10 @@ def docker_checks(container: str, image: str, code_dir: Path) -> dict[str, Any]:
         "composeConfig": {
             "status": status(compose_config["ok"]),
             "output": compose_config["output"] or "docker compose config --quiet 无输出，表示语法通过。",
-            "advice": "" if compose_config["ok"] else "compose配置无效。检查.env是否存在、ZLM_IMAGE是否为课程统一镜像、缩进是否被修改。",
+              "advice": "" if compose_config["ok"] else (
+                  "先在项目2Compose目录执行cp .env.example .env，再核对ZLM_IMAGE和ZLM_CONTAINER；"
+                  "不要在变量为空时执行docker compose up。"
+              ),
         },
         "containerShell": {
             "status": status(container_echo["ok"]),
@@ -366,7 +390,7 @@ def project_files_check(code_dir: Path) -> dict[str, Any]:
         **details,
         "output": json.dumps(details, ensure_ascii=False),
         "advice": "" if ok else (
-            "在项目2/07_起点代码中复制.env.example为.env，并核对课程统一镜像ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b。"
+            "在项目2/起点代码中复制.env.example为.env，并核对课程统一镜像ghcr.io/airai-lab/zlmediakit:2026.06.14-5f11d3b。"
             "ZLM_CONTAINER保持zlm_g01。"
         ),
     }
@@ -528,7 +552,7 @@ def build_parser() -> argparse.ArgumentParser:
         description="项目0环境验收：检查Ubuntu WSL2、Docker、ZLMediaKit、推流和人工播放复核。",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
-    parser.add_argument("--code-dir", type=Path, default=None, help="项目2compose目录；默认自动查找项目2/07_起点代码。")
+    parser.add_argument("--code-dir", type=Path, default=None, help="项目2compose目录；默认自动查找项目2/起点代码。")
     parser.add_argument("--data-file", type=Path, default=PACKAGE_ROOT / "data" / "passage.mp4", help="用于短时推流的测试视频。")
     parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent / "evidence", help="JSON和Markdown报告输出目录。")
     parser.add_argument("--container", default="zlm_g01", help="ZLMediaKit容器名，与.env保持一致。")

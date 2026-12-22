@@ -3,7 +3,7 @@
 ## 基本流程
 
 ```bash
-cd '/mnt/d/net-course/计算机网络应用/06_综合验收与答辩/07_起点代码'
+cd '/mnt/d/net-course/release/student/computer_network/06_综合验收与答辩/起点代码'
 python3 report_generator.py --output ../project_report.md
 python3 acceptance_check.py --root ../..
 python3 package_project.py --source ../.. --output ../submission/project-final.zip
