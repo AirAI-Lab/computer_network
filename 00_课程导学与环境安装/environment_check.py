@@ -107,6 +107,9 @@ def run(command: list[str], timeout: int = 20, cwd: Path | None = None) -> dict[
             "ok": completed.returncode == 0,
             "returnCode": completed.returncode,
             "output": output[-4000:],
+            "outputFull": output,
+            "stdout": completed.stdout,
+            "stderr": completed.stderr,
             "timedOut": False,
         }
     except subprocess.TimeoutExpired as error:
@@ -120,6 +123,9 @@ def run(command: list[str], timeout: int = 20, cwd: Path | None = None) -> dict[
             "ok": False,
             "returnCode": None,
             "output": (stdout + "\n" + stderr).strip()[-4000:],
+            "outputFull": (stdout + "\n" + stderr).strip(),
+            "stdout": stdout,
+            "stderr": stderr,
             "timedOut": True,
         }
     except Exception as error:
@@ -127,6 +133,9 @@ def run(command: list[str], timeout: int = 20, cwd: Path | None = None) -> dict[
             "ok": False,
             "returnCode": None,
             "output": f"无法执行命令 {command[0]}：{error}",
+            "outputFull": f"无法执行命令 {command[0]}：{error}",
+            "stdout": "",
+            "stderr": "",
             "timedOut": False,
         }
 
@@ -350,8 +359,12 @@ def ffprobe_media(path: Path) -> dict[str, Any]:
     }
     if result["ok"]:
         try:
-            payload = json.loads(result["output"])
+            payload = json.loads(result["stdout"] or result["outputFull"])
+            if not isinstance(payload, dict):
+                raise TypeError("ffprobe输出不是JSON对象")
             streams = payload.get("streams", [])
+            if not isinstance(streams, list):
+                raise TypeError("ffprobe streams不是数组")
             video_codecs = [item.get("codec_name") for item in streams if item.get("codec_type") == "video"]
             audio_codecs = [item.get("codec_name") for item in streams if item.get("codec_type") == "audio"]
             media.update({
@@ -363,9 +376,10 @@ def ffprobe_media(path: Path) -> dict[str, Any]:
             if not video_codecs:
                 media["status"] = "failed"
                 media["advice"] = "文件存在但没有视频流，不能作为推流验收素材。"
-        except json.JSONDecodeError:
+        except (json.JSONDecodeError, AttributeError, KeyError, TypeError) as error:
             media["status"] = "failed"
-            media["advice"] = "ffprobe输出无法解析为JSON，请保存完整输出并联系教师。"
+            media["advice"] = f"ffprobe输出无法解析为JSON：{error}。请保存完整输出并联系教师。"
+            media["parseError"] = str(error)
     return media
 
 

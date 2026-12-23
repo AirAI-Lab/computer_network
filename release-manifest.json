@@ -1,8 +1,8 @@
 {
   "name": "计算机网络应用学生公开版",
-  "generatedAt": "2026-12-22T14:14:19",
+  "generatedAt": "2026-12-23T11:15:41",
   "fileCount": 86,
-  "totalBytes": 124662137,
+  "totalBytes": 124662843,
   "files": [
     {
       "path": ".gitattributes",
@@ -16,8 +16,8 @@
     },
     {
       "path": "00_课程导学与环境安装/environment_check.py",
-      "bytes": 28263,
-      "sha256": "0100cab2cd03a462b8056dcf8e4b8be7615e3b599e184a3b0df6a91b021ad93e"
+      "bytes": 28969,
+      "sha256": "d3875aacb8d379d5b3fb792aabe7182e266dbf10eafc7b40dab80a0468dbee7f"
     },
     {
       "path": "00_课程导学与环境安装/install_docker_engine_ubuntu.sh",
